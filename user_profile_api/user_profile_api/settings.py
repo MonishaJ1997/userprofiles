@@ -4,9 +4,9 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 SECRET_KEY = 'django-insecure-v6(t18kz1=n=(_%p=g4vs7%4x3^f(ff3^53dzq#v9x2f7j)_!z'
 
-DEBUG = True
+DEBUG = False
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ["*"]
 
 INSTALLED_APPS = [
     'django.contrib.admin',
@@ -83,3 +83,4 @@ REST_FRAMEWORK = {
         'user': '5/min',
     }
 }
+
